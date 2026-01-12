@@ -1,0 +1,628 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.1 (Python 3.14.2 on win32)" generated="2026-01-06T23:03:03.913719" rpa="false" schemaversion="5">
+<suite id="s1" name="Robot-Filed-2" source="D:\robot-filed-2">
+<suite id="s1-s1" name="Tests" source="D:\robot-filed-2\tests">
+<suite id="s1-s1-s1" name="Form" source="D:\robot-filed-2\tests\form">
+<suite id="s1-s1-s1-s1" name="Form Suite" source="D:\robot-filed-2\tests\form\form_suite.robot">
+<kw name="Open Browser To Site" type="SETUP">
+<kw name="Open Browser Session" owner="web_common">
+<kw name="New Browser" owner="Browser">
+<msg time="2026-01-06T23:03:04.456003" level="INFO">{"browser": "chromium", "headless": false, "chromiumSandbox": false, "devtools": false, "handleSIGHUP": true, "handleSIGINT": true, "handleSIGTERM": true, "slowMo": 0.0, "timeout": 30000.0, "tracesDir": "D:\\robot-filed-2\\results\\browser\\traces\\temp\\72b37ba5-63f3-4295-b3f3-962173e31393"}</msg>
+<msg time="2026-01-06T23:03:04.492794" level="INFO">Starting Browser process D:\robot-filed-2\.venv\Lib\site-packages\Browser\wrapper\index.js using at 127.0.0.1:50663</msg>
+<msg time="2026-01-06T23:03:15.710094" level="INFO">Successfully created browser with options: {"browser":"chromium","headless":false,"chromiumSandbox":false,"devtools":false,"handleSIGHUP":true,"handleSIGINT":true,"handleSIGTERM":true,"slowMo":0,"timeout":30000,"tracesDir":"D:\\robot-filed-2\\results\\browser\\traces\\temp\\72b37ba5-63f3-4295-b3f3-962173e31393"}</msg>
+<arg>${BROWSER}</arg>
+<arg>headless=${HEADLESS}</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Create a new playwright Browser with specified options.</doc>
+<status status="PASS" start="2026-01-06T23:03:04.452336" elapsed="11.258564"/>
+</kw>
+<kw name="New Context" owner="Browser">
+<msg time="2026-01-06T23:03:15.715075" level="INFO">{
+  "acceptDownloads": true,
+  "bypassCSP": false,
+  "forcedColors": "none",
+  "ignoreHTTPSErrors": false,
+  "javaScriptEnabled": true,
+  "offline": false,
+  "reducedMotion": "no-preference",
+  "serviceWorkers": "allow",
+  "viewport": {
+    "height": 720,
+    "width": 1280
+  }
+}</msg>
+<msg time="2026-01-06T23:03:15.746926" level="INFO">Successfully created context. </msg>
+<msg time="2026-01-06T23:03:15.747523" level="INFO">{'acceptDownloads': True, 'bypassCSP': False, 'forcedColors': 'none', 'ignoreHTTPSErrors': False, 'javaScriptEnabled': True, 'offline': False, 'reducedMotion': 'no-preference', 'serviceWorkers': 'allow', 'viewport': {'height': 720, 'width': 1280}}</msg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Create a new BrowserContext with specified options.</doc>
+<status status="PASS" start="2026-01-06T23:03:15.711626" elapsed="0.036352"/>
+</kw>
+<kw name="New Page" owner="Browser">
+<msg time="2026-01-06T23:03:16.084718" level="INFO">Successfully initialized new page object and opened url: about:blank</msg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Open a new Page.</doc>
+<status status="PASS" start="2026-01-06T23:03:15.748504" elapsed="0.338816"/>
+</kw>
+<status status="PASS" start="2026-01-06T23:03:04.451529" elapsed="11.636162"/>
+</kw>
+<kw name="Go To Base" owner="web_common">
+<kw name="Go To" owner="Browser">
+<msg time="2026-01-06T23:03:22.127008" level="INFO">Successfully opened URL https://demoqa.com/automation-practice-form</msg>
+<arg>${url}</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Navigates to the given ``url``.</doc>
+<status status="PASS" start="2026-01-06T23:03:16.089288" elapsed="6.038057"/>
+</kw>
+<arg>${BASE_URL}</arg>
+<status status="PASS" start="2026-01-06T23:03:16.088563" elapsed="6.038991"/>
+</kw>
+<status status="PASS" start="2026-01-06T23:03:04.450928" elapsed="17.676760"/>
+</kw>
+<test id="s1-s1-s1-s1-t1" name="Practice Form" line="16">
+<kw name="Go To Base" owner="web_common">
+<kw name="Go To" owner="Browser">
+<msg time="2026-01-06T23:03:24.333651" level="INFO">Successfully opened URL https://demoqa.com/automation-practice-form</msg>
+<arg>${url}</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Navigates to the given ``url``.</doc>
+<status status="PASS" start="2026-01-06T23:03:22.161619" elapsed="2.172794"/>
+</kw>
+<arg>${BASE_URL}</arg>
+<status status="PASS" start="2026-01-06T23:03:22.160818" elapsed="2.174063"/>
+</kw>
+<kw name="I input Thao in the First Name field" owner="web_common" source_name="I input ${value} in the ${placeholder} field">
+<kw name="Input By Placeholder" owner="locators_common">
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-01-06T23:03:24.338216" level="INFO">${locator} = xpath=//input[contains(@placeholder, 'First Name')]</msg>
+<var>${locator}</var>
+<arg>xpath=//input[contains(@placeholder, '${placeholder}')]</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-01-06T23:03:24.337361" elapsed="0.001027"/>
+</kw>
+<return>
+<value>${locator}</value>
+<status status="PASS" start="2026-01-06T23:03:24.338545" elapsed="0.000263"/>
+</return>
+<msg time="2026-01-06T23:03:24.339022" level="INFO">${locator} = xpath=//input[contains(@placeholder, 'First Name')]</msg>
+<var>${locator}</var>
+<arg>${placeholder}</arg>
+<status status="PASS" start="2026-01-06T23:03:24.336760" elapsed="0.002386"/>
+</kw>
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2026-01-06T23:03:24.401598" level="INFO">Waited for Element with selector xpath=//input[contains(@placeholder, 'First Name')] at state visible</msg>
+<arg>${locator}</arg>
+<arg>visible</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="PASS" start="2026-01-06T23:03:24.339359" elapsed="0.062656"/>
+</kw>
+<kw name="Clear Text" owner="Browser">
+<arg>${locator}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-01-06T23:03:24.402483" elapsed="0.069686"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-01-06T23:03:24.473977" level="INFO">Fills the text 'Thao' in the given field.</msg>
+<arg>${locator}</arg>
+<arg>${value}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-01-06T23:03:24.472729" elapsed="0.027258"/>
+</kw>
+<status status="PASS" start="2026-01-06T23:03:24.335784" elapsed="0.164617"/>
+</kw>
+<kw name="I input Nguyen in the Last Name field" owner="web_common" source_name="I input ${value} in the ${placeholder} field">
+<kw name="Input By Placeholder" owner="locators_common">
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-01-06T23:03:24.505682" level="INFO">${locator} = xpath=//input[contains(@placeholder, 'Last Name')]</msg>
+<var>${locator}</var>
+<arg>xpath=//input[contains(@placeholder, '${placeholder}')]</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-01-06T23:03:24.503501" elapsed="0.002488"/>
+</kw>
+<return>
+<value>${locator}</value>
+<status status="PASS" start="2026-01-06T23:03:24.506189" elapsed="0.000508"/>
+</return>
+<msg time="2026-01-06T23:03:24.507009" level="INFO">${locator} = xpath=//input[contains(@placeholder, 'Last Name')]</msg>
+<var>${locator}</var>
+<arg>${placeholder}</arg>
+<status status="PASS" start="2026-01-06T23:03:24.502495" elapsed="0.004882"/>
+</kw>
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2026-01-06T23:03:24.660813" level="INFO">Waited for Element with selector xpath=//input[contains(@placeholder, 'Last Name')] at state visible</msg>
+<arg>${locator}</arg>
+<arg>visible</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="PASS" start="2026-01-06T23:03:24.508281" elapsed="0.153375"/>
+</kw>
+<kw name="Clear Text" owner="Browser">
+<arg>${locator}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-01-06T23:03:24.662585" elapsed="0.031667"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-01-06T23:03:24.696102" level="INFO">Fills the text 'Nguyen' in the given field.</msg>
+<arg>${locator}</arg>
+<arg>${value}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-01-06T23:03:24.694839" elapsed="0.070830"/>
+</kw>
+<status status="PASS" start="2026-01-06T23:03:24.501199" elapsed="0.264902"/>
+</kw>
+<kw name="I input nmphthao@gmail.com in the name@example.com field" owner="web_common" source_name="I input ${value} in the ${placeholder} field">
+<kw name="Input By Placeholder" owner="locators_common">
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-01-06T23:03:24.773149" level="INFO">${locator} = xpath=//input[contains(@placeholder, 'name@example.com')]</msg>
+<var>${locator}</var>
+<arg>xpath=//input[contains(@placeholder, '${placeholder}')]</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-01-06T23:03:24.771979" elapsed="0.001538"/>
+</kw>
+<return>
+<value>${locator}</value>
+<status status="PASS" start="2026-01-06T23:03:24.773830" elapsed="0.001085"/>
+</return>
+<msg time="2026-01-06T23:03:24.775462" level="INFO">${locator} = xpath=//input[contains(@placeholder, 'name@example.com')]</msg>
+<var>${locator}</var>
+<arg>${placeholder}</arg>
+<status status="PASS" start="2026-01-06T23:03:24.770711" elapsed="0.005192"/>
+</kw>
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2026-01-06T23:03:24.788524" level="INFO">Waited for Element with selector xpath=//input[contains(@placeholder, 'name@example.com')] at state visible</msg>
+<arg>${locator}</arg>
+<arg>visible</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="PASS" start="2026-01-06T23:03:24.776734" elapsed="0.012663"/>
+</kw>
+<kw name="Clear Text" owner="Browser">
+<arg>${locator}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-01-06T23:03:24.789976" elapsed="0.031384"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-01-06T23:03:24.823326" level="INFO">Fills the text 'nmphthao@gmail.com' in the given field.</msg>
+<arg>${locator}</arg>
+<arg>${value}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-01-06T23:03:24.821971" elapsed="0.031089"/>
+</kw>
+<status status="PASS" start="2026-01-06T23:03:24.769377" elapsed="0.084184"/>
+</kw>
+<kw name="I input 1234567890 in the Mobile Number field" owner="web_common" source_name="I input ${value} in the ${placeholder} field">
+<kw name="Input By Placeholder" owner="locators_common">
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-01-06T23:03:24.863319" level="INFO">${locator} = xpath=//input[contains(@placeholder, 'Mobile Number')]</msg>
+<var>${locator}</var>
+<arg>xpath=//input[contains(@placeholder, '${placeholder}')]</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-01-06T23:03:24.858928" elapsed="0.004886"/>
+</kw>
+<return>
+<value>${locator}</value>
+<status status="PASS" start="2026-01-06T23:03:24.864400" elapsed="0.000680"/>
+</return>
+<msg time="2026-01-06T23:03:24.865555" level="INFO">${locator} = xpath=//input[contains(@placeholder, 'Mobile Number')]</msg>
+<var>${locator}</var>
+<arg>${placeholder}</arg>
+<status status="PASS" start="2026-01-06T23:03:24.856151" elapsed="0.009867"/>
+</kw>
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2026-01-06T23:03:24.882382" level="INFO">Waited for Element with selector xpath=//input[contains(@placeholder, 'Mobile Number')] at state visible</msg>
+<arg>${locator}</arg>
+<arg>visible</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="PASS" start="2026-01-06T23:03:24.866570" elapsed="0.016415"/>
+</kw>
+<kw name="Clear Text" owner="Browser">
+<arg>${locator}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-01-06T23:03:24.883585" elapsed="0.020865"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-01-06T23:03:24.906944" level="INFO">Fills the text '1234567890' in the given field.</msg>
+<arg>${locator}</arg>
+<arg>${value}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-01-06T23:03:24.905119" elapsed="0.045250"/>
+</kw>
+<status status="PASS" start="2026-01-06T23:03:24.854493" elapsed="0.096389"/>
+</kw>
+<kw name="I select Female in the gender radio/checkbox" owner="web_common" source_name="I select ${label} in the gender radio/checkbox">
+<kw name="Select Radio/Checkbox Option By Label" owner="locators_common">
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-01-06T23:03:25.013900" level="INFO">${locator} = xpath=//label[text()='Female']</msg>
+<var>${locator}</var>
+<arg>xpath=//label[text()='${label}']</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-01-06T23:03:25.011623" elapsed="0.002958"/>
+</kw>
+<return>
+<value>${locator}</value>
+<status status="PASS" start="2026-01-06T23:03:25.015202" elapsed="0.000607"/>
+</return>
+<msg time="2026-01-06T23:03:25.016270" level="INFO">${locator} = xpath=//label[text()='Female']</msg>
+<var>${locator}</var>
+<arg>${label}</arg>
+<status status="PASS" start="2026-01-06T23:03:25.005027" elapsed="0.012384"/>
+</kw>
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2026-01-06T23:03:25.038975" level="INFO">Waited for Element with selector xpath=//label[text()='Female'] at state visible</msg>
+<arg>${locator}</arg>
+<arg>visible</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="PASS" start="2026-01-06T23:03:25.018266" elapsed="0.021589"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2026-01-06T23:03:25.044832" level="INFO">Clicks the element 'xpath=//label[text()='Female']'.</msg>
+<arg>${locator}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-01-06T23:03:25.040419" elapsed="0.506206"/>
+</kw>
+<status status="PASS" start="2026-01-06T23:03:25.000496" elapsed="0.546693"/>
+</kw>
+<kw name="I select Sports in the gender radio/checkbox" owner="web_common" source_name="I select ${label} in the gender radio/checkbox">
+<kw name="Select Radio/Checkbox Option By Label" owner="locators_common">
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-01-06T23:03:25.563900" level="INFO">${locator} = xpath=//label[text()='Sports']</msg>
+<var>${locator}</var>
+<arg>xpath=//label[text()='${label}']</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-01-06T23:03:25.562387" elapsed="0.001952"/>
+</kw>
+<return>
+<value>${locator}</value>
+<status status="PASS" start="2026-01-06T23:03:25.564846" elapsed="0.000601"/>
+</return>
+<msg time="2026-01-06T23:03:25.566105" level="INFO">${locator} = xpath=//label[text()='Sports']</msg>
+<var>${locator}</var>
+<arg>${label}</arg>
+<status status="PASS" start="2026-01-06T23:03:25.559219" elapsed="0.007253"/>
+</kw>
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2026-01-06T23:03:25.603473" level="INFO">Waited for Element with selector xpath=//label[text()='Sports'] at state visible</msg>
+<arg>${locator}</arg>
+<arg>visible</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="PASS" start="2026-01-06T23:03:25.567425" elapsed="0.038748"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2026-01-06T23:03:25.612122" level="INFO">Clicks the element 'xpath=//label[text()='Sports']'.</msg>
+<arg>${locator}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-01-06T23:03:25.607039" elapsed="0.329555"/>
+</kw>
+<status status="PASS" start="2026-01-06T23:03:25.557648" elapsed="0.379453"/>
+</kw>
+<kw name="I select Music in the gender radio/checkbox" owner="web_common" source_name="I select ${label} in the gender radio/checkbox">
+<kw name="Select Radio/Checkbox Option By Label" owner="locators_common">
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-01-06T23:03:25.943216" level="INFO">${locator} = xpath=//label[text()='Music']</msg>
+<var>${locator}</var>
+<arg>xpath=//label[text()='${label}']</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-01-06T23:03:25.941405" elapsed="0.002188"/>
+</kw>
+<return>
+<value>${locator}</value>
+<status status="PASS" start="2026-01-06T23:03:25.944003" elapsed="0.000718"/>
+</return>
+<msg time="2026-01-06T23:03:25.945262" level="INFO">${locator} = xpath=//label[text()='Music']</msg>
+<var>${locator}</var>
+<arg>${label}</arg>
+<status status="PASS" start="2026-01-06T23:03:25.939761" elapsed="0.005937"/>
+</kw>
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2026-01-06T23:03:25.990720" level="INFO">Waited for Element with selector xpath=//label[text()='Music'] at state visible</msg>
+<arg>${locator}</arg>
+<arg>visible</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="PASS" start="2026-01-06T23:03:25.946301" elapsed="0.045141"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2026-01-06T23:03:25.995177" level="INFO">Clicks the element 'xpath=//label[text()='Music']'.</msg>
+<arg>${locator}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-01-06T23:03:25.992155" elapsed="0.091298"/>
+</kw>
+<status status="PASS" start="2026-01-06T23:03:25.938150" elapsed="0.145796"/>
+</kw>
+<kw name="I select NCR in the State dropdown" owner="web_common" source_name="I select ${value} in the State dropdown">
+<kw name="Get State Dropdown Locator" owner="locators_common">
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-01-06T23:03:26.089459" level="INFO">${locator} = xpath=//div[@id='state']//*[contains(@class, 'css-1hwfws3')]</msg>
+<var>${locator}</var>
+<arg>xpath=//div[@id='state']//*[contains(@class, 'css-1hwfws3')]</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-01-06T23:03:26.088050" elapsed="0.002046"/>
+</kw>
+<return>
+<value>${locator}</value>
+<status status="PASS" start="2026-01-06T23:03:26.090790" elapsed="0.000524"/>
+</return>
+<msg time="2026-01-06T23:03:26.091876" level="INFO">${dropdown} = xpath=//div[@id='state']//*[contains(@class, 'css-1hwfws3')]</msg>
+<var>${dropdown}</var>
+<status status="PASS" start="2026-01-06T23:03:26.086837" elapsed="0.005431"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2026-01-06T23:03:26.095731" level="INFO">Clicks the element 'xpath=//div[@id='state']//*[contains(@class, 'css-1hwfws3')]'.</msg>
+<arg>${dropdown}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-01-06T23:03:26.093118" elapsed="0.177649"/>
+</kw>
+<kw name="Get State Dropdown Option Locator" owner="locators_common">
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-01-06T23:03:26.275069" level="INFO">${locator} = xpath=//div[text()='NCR']</msg>
+<var>${locator}</var>
+<arg>xpath=//div[text()='${value}']</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-01-06T23:03:26.273238" elapsed="0.002343"/>
+</kw>
+<return>
+<value>${locator}</value>
+<status status="PASS" start="2026-01-06T23:03:26.276020" elapsed="0.000595"/>
+</return>
+<msg time="2026-01-06T23:03:26.277200" level="INFO">${option} = xpath=//div[text()='NCR']</msg>
+<var>${option}</var>
+<arg>${value}</arg>
+<status status="PASS" start="2026-01-06T23:03:26.271730" elapsed="0.005946"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2026-01-06T23:03:26.280251" level="INFO">Clicks the element 'xpath=//div[text()='NCR']'.</msg>
+<arg>${option}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-01-06T23:03:26.278367" elapsed="0.273576"/>
+</kw>
+<status status="PASS" start="2026-01-06T23:03:26.085163" elapsed="0.467120"/>
+</kw>
+<kw name="I select Gurgaon in the City dropdown" owner="web_common" source_name="I select ${value} in the City dropdown">
+<kw name="Get City Dropdown Locator" owner="locators_common">
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-01-06T23:03:26.557672" level="INFO">${locator} = xpath=//div[@id='city']//*[contains(@class, 'css-1hwfws3')]</msg>
+<var>${locator}</var>
+<arg>xpath=//div[@id='city']//*[contains(@class, 'css-1hwfws3')]</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-01-06T23:03:26.555896" elapsed="0.002738"/>
+</kw>
+<return>
+<value>${locator}</value>
+<status status="PASS" start="2026-01-06T23:03:26.559427" elapsed="0.001113"/>
+</return>
+<msg time="2026-01-06T23:03:26.561138" level="INFO">${dropdown} = xpath=//div[@id='city']//*[contains(@class, 'css-1hwfws3')]</msg>
+<var>${dropdown}</var>
+<status status="PASS" start="2026-01-06T23:03:26.554569" elapsed="0.007769"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2026-01-06T23:03:26.564960" level="INFO">Clicks the element 'xpath=//div[@id='city']//*[contains(@class, 'css-1hwfws3')]'.</msg>
+<arg>${dropdown}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-01-06T23:03:26.563049" elapsed="0.080407"/>
+</kw>
+<kw name="Get City Dropdown Option Locator" owner="locators_common">
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-01-06T23:03:26.647899" level="INFO">${locator} = xpath=//div[text()='Gurgaon']</msg>
+<var>${locator}</var>
+<arg>xpath=//div[text()='${value}']</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-01-06T23:03:26.646412" elapsed="0.002105"/>
+</kw>
+<return>
+<value>${locator}</value>
+<status status="PASS" start="2026-01-06T23:03:26.648819" elapsed="0.000535"/>
+</return>
+<msg time="2026-01-06T23:03:26.649921" level="INFO">${option} = xpath=//div[text()='Gurgaon']</msg>
+<var>${option}</var>
+<arg>${value}</arg>
+<status status="PASS" start="2026-01-06T23:03:26.644526" elapsed="0.005776"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2026-01-06T23:03:26.653278" level="INFO">Clicks the element 'xpath=//div[text()='Gurgaon']'.</msg>
+<arg>${option}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-01-06T23:03:26.651190" elapsed="0.169999"/>
+</kw>
+<status status="PASS" start="2026-01-06T23:03:26.553262" elapsed="0.268400"/>
+</kw>
+<kw name="I input 123 Main Street in the Current Address field" owner="web_common" source_name="I input ${value} in the Current Address field">
+<kw name="Get Current Address Locator" owner="locators_common">
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-01-06T23:03:26.827299" level="INFO">${locator} = id=currentAddress</msg>
+<var>${locator}</var>
+<arg>id=currentAddress</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-01-06T23:03:26.824748" elapsed="0.003318"/>
+</kw>
+<return>
+<value>${locator}</value>
+<status status="PASS" start="2026-01-06T23:03:26.828448" elapsed="0.001478"/>
+</return>
+<msg time="2026-01-06T23:03:26.830819" level="INFO">${locator} = id=currentAddress</msg>
+<var>${locator}</var>
+<status status="PASS" start="2026-01-06T23:03:26.823460" elapsed="0.007617"/>
+</kw>
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2026-01-06T23:03:26.847193" level="INFO">Waited for Element with selector id=currentAddress at state visible</msg>
+<arg>${locator}</arg>
+<arg>visible</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="PASS" start="2026-01-06T23:03:26.831421" elapsed="0.016169"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-01-06T23:03:26.849601" level="INFO">Fills the text '123 Main Street' in the given field.</msg>
+<arg>${locator}</arg>
+<arg>${value}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-01-06T23:03:26.848023" elapsed="0.022251"/>
+</kw>
+<status status="PASS" start="2026-01-06T23:03:26.822509" elapsed="0.048125"/>
+</kw>
+<kw name="I input 01 Jan 2000 in the Date of Birth field" owner="web_common" source_name="I input ${value} in the Date of Birth field">
+<kw name="Get Date Of Birth Locator" owner="locators_common">
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-01-06T23:03:26.877934" level="INFO">${locator} = id=dateOfBirthInput</msg>
+<var>${locator}</var>
+<arg>id=dateOfBirthInput</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-01-06T23:03:26.875510" elapsed="0.003214"/>
+</kw>
+<return>
+<value>${locator}</value>
+<status status="PASS" start="2026-01-06T23:03:26.879252" elapsed="0.000569"/>
+</return>
+<msg time="2026-01-06T23:03:26.880511" level="INFO">${locator} = id=dateOfBirthInput</msg>
+<var>${locator}</var>
+<status status="PASS" start="2026-01-06T23:03:26.873961" elapsed="0.006954"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2026-01-06T23:03:26.883644" level="INFO">Clicks the element 'id=dateOfBirthInput'.</msg>
+<arg>${locator}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-01-06T23:03:26.881634" elapsed="0.169874"/>
+</kw>
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2026-01-06T23:03:27.066984" level="INFO">Waited for Element with selector id=dateOfBirthInput at state visible</msg>
+<arg>${locator}</arg>
+<arg>visible</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="PASS" start="2026-01-06T23:03:27.052268" elapsed="0.015619"/>
+</kw>
+<kw name="Clear Text" owner="Browser">
+<arg>${locator}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-01-06T23:03:27.068505" elapsed="0.062854"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-01-06T23:03:27.134040" level="INFO">Fills the text '01 Jan 2000' in the given field.</msg>
+<msg time="2026-01-06T23:03:29.272514" level="INFO">Keyword 'Take Screenshot  fail-screenshot-{index}' could not be run on failure:
+Error: Tried to take screenshot, but no page was open.</msg>
+<msg time="2026-01-06T23:03:29.274034" level="INFO">See also file:///D:/robot-filed-2/results/playwright-log.txt for additional details.</msg>
+<msg time="2026-01-06T23:03:29.279087" level="FAIL">Error: locator.fill: Target page, context or browser has been closed
+Call log:
+  - waiting for locator('id=dateOfBirthInput')
+</msg>
+<arg>${locator}</arg>
+<arg>${value}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="FAIL" start="2026-01-06T23:03:27.132053" elapsed="2.321568">Error: locator.fill: Target page, context or browser has been closed
+Call log:
+  - waiting for locator('id=dateOfBirthInput')
+</status>
+</kw>
+<kw name="Press Keys" owner="Browser">
+<arg>${locator}</arg>
+<arg>ENTER</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Types the given key combination into element found by ``selector``.</doc>
+<status status="NOT RUN" start="2026-01-06T23:03:29.454100" elapsed="0.000403"/>
+</kw>
+<status status="FAIL" start="2026-01-06T23:03:26.872012" elapsed="2.582907">Error: locator.fill: Target page, context or browser has been closed
+Call log:
+  - waiting for locator('id=dateOfBirthInput')
+</status>
+</kw>
+<status status="FAIL" start="2026-01-06T23:03:22.127804" elapsed="7.327960">Error: locator.fill: Target page, context or browser has been closed
+Call log:
+  - waiting for locator('id=dateOfBirthInput')
+</status>
+</test>
+<kw name="Close Browser Session" owner="web_common" type="TEARDOWN">
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-01-06T23:03:32.508605" level="INFO">Slept 3 seconds.</msg>
+<arg>3s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-01-06T23:03:29.506577" elapsed="3.002587"/>
+</kw>
+<kw name="Close Browser" owner="Browser">
+<msg time="2026-01-06T23:03:33.053854" level="INFO">Closed browser</msg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-01-06T23:03:32.509685" elapsed="0.544480"/>
+</kw>
+<status status="PASS" start="2026-01-06T23:03:29.505577" elapsed="3.548796"/>
+</kw>
+<status status="FAIL" start="2026-01-06T23:03:04.021796" elapsed="29.032709"/>
+</suite>
+<status status="FAIL" start="2026-01-06T23:03:04.014113" elapsed="29.050132"/>
+</suite>
+<status status="FAIL" start="2026-01-06T23:03:04.007179" elapsed="29.060812"/>
+</suite>
+<status status="FAIL" start="2026-01-06T23:03:03.955228" elapsed="29.116951"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="1" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Robot-Filed-2" id="s1" pass="0" fail="1" skip="0">Robot-Filed-2</stat>
+<stat name="Tests" id="s1-s1" pass="0" fail="1" skip="0">Robot-Filed-2.Tests</stat>
+<stat name="Form" id="s1-s1-s1" pass="0" fail="1" skip="0">Robot-Filed-2.Tests.Form</stat>
+<stat name="Form Suite" id="s1-s1-s1-s1" pass="0" fail="1" skip="0">Robot-Filed-2.Tests.Form.Form Suite</stat>
+</suite>
+</statistics>
+<errors>
+<msg time="2026-01-06T23:03:04.437962" level="ERROR">Error in file 'D:\robot-filed-2\resources\locators\locators_common.robot' on line 3: Resource file '..\keywords\web-common.robot' does not exist.</msg>
+</errors>
+</robot>

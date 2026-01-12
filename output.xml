@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.1 (Python 3.14.2 on win32)" generated="2026-01-12T21:36:39.271141" rpa="false" schemaversion="5">
+<suite id="s1" name="Form Suite" source="D:\robot-filed-2\tests\form\form_suite.robot">
+<kw name="Open Browser To Site" type="SETUP">
+<kw name="Open Browser Session" owner="web_common">
+<kw name="New Browser" owner="Browser">
+<msg time="2026-01-12T21:36:40.612177" level="INFO">{"browser": "chromium", "headless": false, "chromiumSandbox": false, "devtools": false, "handleSIGHUP": true, "handleSIGINT": true, "handleSIGTERM": true, "slowMo": 0.0, "timeout": 30000.0, "tracesDir": "D:\\robot-filed-2\\browser\\traces\\temp\\bc3c4851-8762-4a7f-a08d-5a0dc73625ae"}</msg>
+<msg time="2026-01-12T21:36:40.754216" level="INFO">Starting Browser process D:\robot-filed-2\.venv\Lib\site-packages\Browser\wrapper\index.js using at 127.0.0.1:49758</msg>
+<msg time="2026-01-12T21:37:01.535521" level="INFO">Successfully created browser with options: {"browser":"chromium","headless":false,"chromiumSandbox":false,"devtools":false,"handleSIGHUP":true,"handleSIGINT":true,"handleSIGTERM":true,"slowMo":0,"timeout":30000,"tracesDir":"D:\\robot-filed-2\\browser\\traces\\temp\\bc3c4851-8762-4a7f-a08d-5a0dc73625ae"}</msg>
+<arg>${BROWSER}</arg>
+<arg>headless=${HEADLESS}</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Create a new playwright Browser with specified options.</doc>
+<status status="PASS" start="2026-01-12T21:36:40.611024" elapsed="20.924950"/>
+</kw>
+<kw name="New Context" owner="Browser">
+<msg time="2026-01-12T21:37:01.538989" level="INFO">{
+  "acceptDownloads": true,
+  "bypassCSP": false,
+  "forcedColors": "none",
+  "ignoreHTTPSErrors": false,
+  "javaScriptEnabled": true,
+  "offline": false,
+  "reducedMotion": "no-preference",
+  "serviceWorkers": "allow",
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  }
+}</msg>
+<msg time="2026-01-12T21:37:01.747285" level="INFO">Successfully created context. </msg>
+<msg time="2026-01-12T21:37:01.747365" level="INFO">{'acceptDownloads': True, 'bypassCSP': False, 'forcedColors': 'none', 'ignoreHTTPSErrors': False, 'javaScriptEnabled': True, 'offline': False, 'reducedMotion': 'no-preference', 'serviceWorkers': 'allow', 'viewport': {'width': 1280, 'height': 720}}</msg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Create a new BrowserContext with specified options.</doc>
+<status status="PASS" start="2026-01-12T21:37:01.536583" elapsed="0.210875"/>
+</kw>
+<kw name="Set Browser Timeout" owner="Browser">
+<arg>${TIMEOUT}</arg>
+<tag>Config</tag>
+<tag>Setter</tag>
+<doc>Sets the timeout used by most input and getter keywords.</doc>
+<status status="PASS" start="2026-01-12T21:37:01.747831" elapsed="0.001011"/>
+</kw>
+<kw name="New Page" owner="Browser">
+<msg time="2026-01-12T21:37:10.866354" level="INFO">Successfully initialized new page object and opened url: about:blank</msg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Open a new Page.</doc>
+<status status="PASS" start="2026-01-12T21:37:01.749034" elapsed="9.117557"/>
+</kw>
+<status status="PASS" start="2026-01-12T21:36:40.610433" elapsed="30.256320"/>
+</kw>
+<kw name="Go To Base" owner="web_common">
+<kw name="Go To" owner="Browser">
+<msg time="2026-01-12T21:37:30.958298" level="INFO">Keyword 'Take Screenshot  fail-screenshot-{index}' could not be run on failure:
+TimeoutError: page.screenshot: Timeout 10000ms exceeded.
+Call log:
+[2m  - taking page screenshot[22m
+[2m  - waiting for fonts to load...[22m
+</msg>
+<msg time="2026-01-12T21:37:30.958588" level="INFO">See also file:///D:/robot-filed-2/playwright-log.txt for additional details.</msg>
+<msg time="2026-01-12T21:37:30.959709" level="FAIL">TimeoutError: page.goto: Timeout 10000ms exceeded.
+Call log:
+  - navigating to "https://demoqa.com/automation-practice-form", waiting until "load"
+</msg>
+<arg>${url}</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Navigates to the given ``url``.</doc>
+<status status="FAIL" start="2026-01-12T21:37:10.868848" elapsed="21.135056">TimeoutError: page.goto: Timeout 10000ms exceeded.
+Call log:
+  - navigating to "https://demoqa.com/automation-practice-form", waiting until "load"
+</status>
+</kw>
+<arg>${BASE_URL}</arg>
+<status status="FAIL" start="2026-01-12T21:37:10.868368" elapsed="21.136145">TimeoutError: page.goto: Timeout 10000ms exceeded.
+Call log:
+  - navigating to "https://demoqa.com/automation-practice-form", waiting until "load"
+</status>
+</kw>
+<status status="FAIL" start="2026-01-12T21:36:40.610036" elapsed="51.394749">TimeoutError: page.goto: Timeout 10000ms exceeded.
+Call log:
+  - navigating to "https://demoqa.com/automation-practice-form", waiting until "load"
+</status>
+</kw>
+<test id="s1-t1" name="Practice Form" line="16">
+<status status="FAIL" start="2026-01-12T21:37:32.005096" elapsed="0.015542">Parent suite setup failed:
+TimeoutError: page.goto: Timeout 10000ms exceeded.
+Call log:
+  - navigating to "https://demoqa.com/automation-practice-form", waiting until "load"
+</status>
+</test>
+<kw name="Close Browser Session" owner="web_common" type="TEARDOWN">
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-01-12T21:37:35.039935" level="INFO">Slept 3 seconds.</msg>
+<arg>3s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-01-12T21:37:32.038061" elapsed="3.002025"/>
+</kw>
+<kw name="Close Browser" owner="Browser">
+<msg time="2026-01-12T21:37:36.159290" level="INFO">Closed browser</msg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-01-12T21:37:35.040380" elapsed="1.119082"/>
+</kw>
+<status status="PASS" start="2026-01-12T21:37:32.037331" elapsed="4.122283"/>
+</kw>
+<status status="FAIL" start="2026-01-12T21:36:39.275067" elapsed="56.884643">Suite setup failed:
+TimeoutError: page.goto: Timeout 10000ms exceeded.
+Call log:
+  - navigating to "https://demoqa.com/automation-practice-form", waiting until "load"
+</status>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="1" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Form Suite" id="s1" pass="0" fail="1" skip="0">Form Suite</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

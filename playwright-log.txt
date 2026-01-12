@@ -1,0 +1,75 @@
+{"level":30,"time":"2026-01-12T14:36:54.968Z","pid":9452,"hostname":"USER","msg":"Listening on 127.0.0.1:49758"}
+{"level":30,"time":"2026-01-12T14:36:55.365Z","pid":9452,"hostname":"USER","msg":"Start of node method newBrowser"}
+{"level":30,"time":"2026-01-12T14:37:01.475Z","pid":9452,"hostname":"USER","msg":"Adding browser to stack: chromium, version: 143.0.7499.4"}
+{"level":30,"time":"2026-01-12T14:37:01.475Z","pid":9452,"hostname":"USER","msg":"Adding 0 contexts to browser"}
+{"level":30,"time":"2026-01-12T14:37:01.475Z","pid":9452,"hostname":"USER","msg":"End of node method newBrowser"}
+{"level":30,"time":"2026-01-12T14:37:01.539Z","pid":9452,"hostname":"USER","msg":"Start of node method newContext"}
+{"level":30,"time":"2026-01-12T14:37:01.539Z","pid":9452,"hostname":"USER","msg":"Creating new context with options: {\"acceptDownloads\":true,\"bypassCSP\":false,\"forcedColors\":\"none\",\"ignoreHTTPSErrors\":false,\"javaScriptEnabled\":true,\"offline\":false,\"reducedMotion\":\"no-preference\",\"serviceWorkers\":\"allow\",\"viewport\":{\"width\":1280,\"height\":720}}"}
+{"level":30,"time":"2026-01-12T14:37:01.540Z","pid":9452,"hostname":"USER","msg":"currentBrowser: {\"name\":\"chromium\",\"browser\":{\"_type\":\"Browser\",\"_guid\":\"browser@b3fe4a3f87fa8739e99ca54cd9297f73\"},\"headless\":false,\"_contextStack\":[],\"id\":\"browser=6a9ae566-0765-494a-9787-8b23e03690e7\"}"}
+{"level":30,"time":"2026-01-12T14:37:01.540Z","pid":9452,"hostname":"USER","msg":"Trace file: "}
+{"level":30,"time":"2026-01-12T14:37:01.743Z","pid":9452,"hostname":"USER","msg":"Setting default timeout for context context=1f901a82-42a1-4230-965f-431a3bbe10cb to 10000"}
+{"level":30,"time":"2026-01-12T14:37:01.743Z","pid":9452,"hostname":"USER","msg":"Changed active context: context=1f901a82-42a1-4230-965f-431a3bbe10cb"}
+{"level":30,"time":"2026-01-12T14:37:01.743Z","pid":9452,"hostname":"USER","msg":"End of node method newContext"}
+{"level":30,"time":"2026-01-12T14:37:01.749Z","pid":9452,"hostname":"USER","msg":"Start of node method newPage"}
+{"level":30,"time":"2026-01-12T14:37:01.750Z","pid":9452,"hostname":"USER","msg":"currentBrowser: {\"name\":\"chromium\",\"browser\":{\"_type\":\"Browser\",\"_guid\":\"browser@b3fe4a3f87fa8739e99ca54cd9297f73\"},\"headless\":false,\"_contextStack\":[{\"id\":\"context=1f901a82-42a1-4230-965f-431a3bbe10cb\",\"c\":{\"_type\":\"BrowserContext\",\"_guid\":\"browser-context@de7bb08b5d18061921aef0ffabf78a75\"},\"pageStack\":[],\"options\":{\"acceptDownloads\":true,\"bypassCSP\":false,\"forcedColors\":\"none\",\"ignoreHTTPSErrors\":false,\"javaScriptEnabled\":true,\"offline\":false,\"reducedMotion\":\"no-preference\",\"serviceWorkers\":\"allow\",\"viewport\":{\"width\":1280,\"height\":720}},\"traceFile\":\"\"}],\"id\":\"browser=6a9ae566-0765-494a-9787-8b23e03690e7\"}"}
+{"level":30,"time":"2026-01-12T14:37:10.702Z","pid":9452,"hostname":"USER","msg":"Video path: undefined"}
+{"level":30,"time":"2026-01-12T14:37:10.702Z","pid":9452,"hostname":"USER","msg":"Changed active page"}
+{"level":30,"time":"2026-01-12T14:37:10.862Z","pid":9452,"hostname":"USER","msg":"End of node method newPage"}
+{"level":30,"time":"2026-01-12T14:37:10.870Z","pid":9452,"hostname":"USER","msg":"Start of node method goTo"}
+{"level":30,"time":"2026-01-12T14:37:20.881Z","pid":9452,"hostname":"USER","msg":"Error of node method goTo"}
+================= Original suppressed error =================
+page.goto: Timeout 10000ms exceeded.
+Call log:
+[2m  - navigating to "https://demoqa.com/automation-practice-form", waiting until "load"[22m
+
+    at goTo (D:\robot-filed-2\.venv\Lib\site-packages\Browser\wrapper\index.js:11143:31)
+    at PlaywrightServer.goTo (D:\robot-filed-2\.venv\Lib\site-packages\Browser\wrapper\index.js:13663:34)
+    at Object.onReceiveHalfClose (D:\robot-filed-2\.venv\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (D:\robot-filed-2\.venv\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (D:\robot-filed-2\.venv\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (D:\robot-filed-2\.venv\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:394:18) {
+  name: 'TimeoutError'
+}
+=============================================================
+{"level":30,"time":"2026-01-12T14:37:20.891Z","pid":9452,"hostname":"USER","msg":"Start of node method takeScreenshot"}
+{"level":30,"time":"2026-01-12T14:37:20.892Z","pid":9452,"hostname":"USER","Take screenshot with options: ":{"path":"D:\\robot-filed-2\\browser\\screenshot\\fail-screenshot-1.png","fileType":"png","fullPage":false,"timeout":10000,"omitBackground":false}}
+{"level":30,"time":"2026-01-12T14:37:30.953Z","pid":9452,"hostname":"USER","msg":"Error of node method  takeScreenshot"}
+================= Original suppressed error =================
+page.screenshot: Timeout 10000ms exceeded.
+Call log:
+[2m  - taking page screenshot[22m
+[2m  - waiting for fonts to load...[22m
+
+    at takeScreenshot (D:\robot-filed-2\.venv\Lib\site-packages\Browser\wrapper\index.js:11166:16)
+    at PlaywrightServer.takeScreenshot (D:\robot-filed-2\.venv\Lib\site-packages\Browser\wrapper\index.js:13635:34)
+    at Object.onReceiveHalfClose (D:\robot-filed-2\.venv\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (D:\robot-filed-2\.venv\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (D:\robot-filed-2\.venv\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (D:\robot-filed-2\.venv\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:394:18) {
+  name: 'TimeoutError'
+}
+=============================================================
+{"level":30,"time":"2026-01-12T14:37:32.007Z","pid":9452,"hostname":"USER","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-01-12T14:37:32.016Z","pid":9452,"hostname":"USER","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-01-12T14:37:32.025Z","pid":9452,"hostname":"USER","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-01-12T14:37:32.030Z","pid":9452,"hostname":"USER","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-01-12T14:37:35.041Z","pid":9452,"hostname":"USER","msg":"Start of node method closeBrowser"}
+{"level":30,"time":"2026-01-12T14:37:35.314Z","pid":9452,"hostname":"USER","msg":"Removed page=06d9cdee-ab1c-4527-9eaa-e21748b3eb4f from context=1f901a82-42a1-4230-965f-431a3bbe10cb page stack"}
+{"level":30,"time":"2026-01-12T14:37:36.156Z","pid":9452,"hostname":"USER","msg":"End of node method closeBrowser"}
+================= Original suppressed error =================
+Error: Browser has been closed.
+    at PlaywrightState.getActiveBrowser (D:\robot-filed-2\.venv\Lib\site-packages\Browser\wrapper\index.js:12672:15)
+    at PlaywrightServer.getActiveBrowser (D:\robot-filed-2\.venv\Lib\site-packages\Browser\wrapper\index.js:13622:59)
+    at PlaywrightServer.setTimeout (D:\robot-filed-2\.venv\Lib\site-packages\Browser\wrapper\index.js:13873:57)
+    at Object.onReceiveHalfClose (D:\robot-filed-2\.venv\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (D:\robot-filed-2\.venv\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (D:\robot-filed-2\.venv\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (D:\robot-filed-2\.venv\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:529:35)
+    at endReadableNT (node:internal/streams/readable:1400:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+=============================================================
+{"level":30,"time":"2026-01-12T14:37:36.162Z","pid":9452,"hostname":"USER","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-01-12T14:37:36.162Z","pid":9452,"hostname":"USER","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-01-12T14:37:37.252Z","pid":9452,"hostname":"USER","msg":"Start of node method closeAllBrowsers"}
+{"level":30,"time":"2026-01-12T14:37:37.252Z","pid":9452,"hostname":"USER","msg":"End of node method closeAllBrowsers"}

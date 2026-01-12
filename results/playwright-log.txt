@@ -1,0 +1,152 @@
+{"level":30,"time":"2026-01-06T16:03:12.335Z","pid":1180,"hostname":"USER","msg":"Listening on 127.0.0.1:50663"}
+{"level":30,"time":"2026-01-06T16:03:12.634Z","pid":1180,"hostname":"USER","msg":"Start of node method newBrowser"}
+{"level":30,"time":"2026-01-06T16:03:15.687Z","pid":1180,"hostname":"USER","msg":"Adding browser to stack: chromium, version: 143.0.7499.4"}
+{"level":30,"time":"2026-01-06T16:03:15.689Z","pid":1180,"hostname":"USER","msg":"Adding 0 contexts to browser"}
+{"level":30,"time":"2026-01-06T16:03:15.689Z","pid":1180,"hostname":"USER","msg":"End of node method newBrowser"}
+{"level":30,"time":"2026-01-06T16:03:15.713Z","pid":1180,"hostname":"USER","msg":"Start of node method newContext"}
+{"level":30,"time":"2026-01-06T16:03:15.713Z","pid":1180,"hostname":"USER","msg":"Creating new context with options: {\"acceptDownloads\":true,\"bypassCSP\":false,\"forcedColors\":\"none\",\"ignoreHTTPSErrors\":false,\"javaScriptEnabled\":true,\"offline\":false,\"reducedMotion\":\"no-preference\",\"serviceWorkers\":\"allow\",\"viewport\":{\"height\":720,\"width\":1280}}"}
+{"level":30,"time":"2026-01-06T16:03:15.713Z","pid":1180,"hostname":"USER","msg":"currentBrowser: {\"name\":\"chromium\",\"browser\":{\"_type\":\"Browser\",\"_guid\":\"browser@04d74c9b39b51d521c1d141ee9f3272b\"},\"headless\":false,\"_contextStack\":[],\"id\":\"browser=fe558eb9-b276-485f-843b-84daf9e4a166\"}"}
+{"level":30,"time":"2026-01-06T16:03:15.713Z","pid":1180,"hostname":"USER","msg":"Trace file: "}
+{"level":30,"time":"2026-01-06T16:03:15.737Z","pid":1180,"hostname":"USER","msg":"Setting default timeout for context context=b39fbd89-e4a1-49e4-a065-d04d0333100a to 10000"}
+{"level":30,"time":"2026-01-06T16:03:15.737Z","pid":1180,"hostname":"USER","msg":"Changed active context: context=b39fbd89-e4a1-49e4-a065-d04d0333100a"}
+{"level":30,"time":"2026-01-06T16:03:15.738Z","pid":1180,"hostname":"USER","msg":"End of node method newContext"}
+{"level":30,"time":"2026-01-06T16:03:15.748Z","pid":1180,"hostname":"USER","msg":"Start of node method newPage"}
+{"level":30,"time":"2026-01-06T16:03:15.749Z","pid":1180,"hostname":"USER","msg":"currentBrowser: {\"name\":\"chromium\",\"browser\":{\"_type\":\"Browser\",\"_guid\":\"browser@04d74c9b39b51d521c1d141ee9f3272b\"},\"headless\":false,\"_contextStack\":[{\"id\":\"context=b39fbd89-e4a1-49e4-a065-d04d0333100a\",\"c\":{\"_type\":\"BrowserContext\",\"_guid\":\"browser-context@370a0235f63d9015a3dbc448ceee762d\"},\"pageStack\":[],\"options\":{\"acceptDownloads\":true,\"bypassCSP\":false,\"forcedColors\":\"none\",\"ignoreHTTPSErrors\":false,\"javaScriptEnabled\":true,\"offline\":false,\"reducedMotion\":\"no-preference\",\"serviceWorkers\":\"allow\",\"viewport\":{\"height\":720,\"width\":1280}},\"traceFile\":\"\"}],\"id\":\"browser=fe558eb9-b276-485f-843b-84daf9e4a166\"}"}
+{"level":30,"time":"2026-01-06T16:03:16.058Z","pid":1180,"hostname":"USER","msg":"Video path: undefined"}
+{"level":30,"time":"2026-01-06T16:03:16.058Z","pid":1180,"hostname":"USER","msg":"Changed active page"}
+{"level":30,"time":"2026-01-06T16:03:16.074Z","pid":1180,"hostname":"USER","msg":"End of node method newPage"}
+{"level":30,"time":"2026-01-06T16:03:16.088Z","pid":1180,"hostname":"USER","msg":"Start of node method goTo"}
+{"level":30,"time":"2026-01-06T16:03:22.119Z","pid":1180,"hostname":"USER","msg":"End of node method goTo"}
+{"level":30,"time":"2026-01-06T16:03:22.129Z","pid":1180,"hostname":"USER","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-01-06T16:03:22.151Z","pid":1180,"hostname":"USER","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-01-06T16:03:22.157Z","pid":1180,"hostname":"USER","msg":"Start of node method goTo"}
+{"level":30,"time":"2026-01-06T16:03:24.325Z","pid":1180,"hostname":"USER","msg":"End of node method goTo"}
+{"level":30,"time":"2026-01-06T16:03:24.336Z","pid":1180,"hostname":"USER","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2026-01-06T16:03:24.338Z","pid":1180,"hostname":"USER","msg":"Strict mode is enabled, find Locator with xpath=//input[contains(@placeholder, 'First Name')] in page."}
+{"level":30,"time":"2026-01-06T16:03:24.391Z","pid":1180,"hostname":"USER","msg":"End of node method waitForElementState"}
+{"level":30,"time":"2026-01-06T16:03:24.401Z","pid":1180,"hostname":"USER","msg":"Start of node method clearText"}
+{"level":30,"time":"2026-01-06T16:03:24.402Z","pid":1180,"hostname":"USER","msg":"Strict mode is enabled, find Locator with xpath=//input[contains(@placeholder, 'First Name')] in page."}
+{"level":30,"time":"2026-01-06T16:03:24.464Z","pid":1180,"hostname":"USER","msg":"End of node method clearText"}
+{"level":30,"time":"2026-01-06T16:03:24.474Z","pid":1180,"hostname":"USER","msg":"Start of node method fillText"}
+{"level":30,"time":"2026-01-06T16:03:24.475Z","pid":1180,"hostname":"USER","msg":"Strict mode is enabled, find Locator with xpath=//input[contains(@placeholder, 'First Name')] in page."}
+{"level":30,"time":"2026-01-06T16:03:24.491Z","pid":1180,"hostname":"USER","msg":"End of node method fillText"}
+{"level":30,"time":"2026-01-06T16:03:24.507Z","pid":1180,"hostname":"USER","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2026-01-06T16:03:24.508Z","pid":1180,"hostname":"USER","msg":"Strict mode is enabled, find Locator with xpath=//input[contains(@placeholder, 'Last Name')] in page."}
+{"level":30,"time":"2026-01-06T16:03:24.651Z","pid":1180,"hostname":"USER","msg":"End of node method waitForElementState"}
+{"level":30,"time":"2026-01-06T16:03:24.662Z","pid":1180,"hostname":"USER","msg":"Start of node method clearText"}
+{"level":30,"time":"2026-01-06T16:03:24.662Z","pid":1180,"hostname":"USER","msg":"Strict mode is enabled, find Locator with xpath=//input[contains(@placeholder, 'Last Name')] in page."}
+{"level":30,"time":"2026-01-06T16:03:24.684Z","pid":1180,"hostname":"USER","msg":"End of node method clearText"}
+{"level":30,"time":"2026-01-06T16:03:24.693Z","pid":1180,"hostname":"USER","msg":"Start of node method fillText"}
+{"level":30,"time":"2026-01-06T16:03:24.693Z","pid":1180,"hostname":"USER","msg":"Strict mode is enabled, find Locator with xpath=//input[contains(@placeholder, 'Last Name')] in page."}
+{"level":30,"time":"2026-01-06T16:03:24.756Z","pid":1180,"hostname":"USER","msg":"End of node method fillText"}
+{"level":30,"time":"2026-01-06T16:03:24.775Z","pid":1180,"hostname":"USER","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2026-01-06T16:03:24.775Z","pid":1180,"hostname":"USER","msg":"Strict mode is enabled, find Locator with xpath=//input[contains(@placeholder, 'name@example.com')] in page."}
+{"level":30,"time":"2026-01-06T16:03:24.780Z","pid":1180,"hostname":"USER","msg":"End of node method waitForElementState"}
+{"level":30,"time":"2026-01-06T16:03:24.789Z","pid":1180,"hostname":"USER","msg":"Start of node method clearText"}
+{"level":30,"time":"2026-01-06T16:03:24.789Z","pid":1180,"hostname":"USER","msg":"Strict mode is enabled, find Locator with xpath=//input[contains(@placeholder, 'name@example.com')] in page."}
+{"level":30,"time":"2026-01-06T16:03:24.813Z","pid":1180,"hostname":"USER","msg":"End of node method clearText"}
+{"level":30,"time":"2026-01-06T16:03:24.821Z","pid":1180,"hostname":"USER","msg":"Start of node method fillText"}
+{"level":30,"time":"2026-01-06T16:03:24.821Z","pid":1180,"hostname":"USER","msg":"Strict mode is enabled, find Locator with xpath=//input[contains(@placeholder, 'name@example.com')] in page."}
+{"level":30,"time":"2026-01-06T16:03:24.844Z","pid":1180,"hostname":"USER","msg":"End of node method fillText"}
+{"level":30,"time":"2026-01-06T16:03:24.864Z","pid":1180,"hostname":"USER","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2026-01-06T16:03:24.864Z","pid":1180,"hostname":"USER","msg":"Strict mode is enabled, find Locator with xpath=//input[contains(@placeholder, 'Mobile Number')] in page."}
+{"level":30,"time":"2026-01-06T16:03:24.874Z","pid":1180,"hostname":"USER","msg":"End of node method waitForElementState"}
+{"level":30,"time":"2026-01-06T16:03:24.881Z","pid":1180,"hostname":"USER","msg":"Start of node method clearText"}
+{"level":30,"time":"2026-01-06T16:03:24.881Z","pid":1180,"hostname":"USER","msg":"Strict mode is enabled, find Locator with xpath=//input[contains(@placeholder, 'Mobile Number')] in page."}
+{"level":30,"time":"2026-01-06T16:03:24.896Z","pid":1180,"hostname":"USER","msg":"End of node method clearText"}
+{"level":30,"time":"2026-01-06T16:03:24.907Z","pid":1180,"hostname":"USER","msg":"Start of node method fillText"}
+{"level":30,"time":"2026-01-06T16:03:24.907Z","pid":1180,"hostname":"USER","msg":"Strict mode is enabled, find Locator with xpath=//input[contains(@placeholder, 'Mobile Number')] in page."}
+{"level":30,"time":"2026-01-06T16:03:24.942Z","pid":1180,"hostname":"USER","msg":"End of node method fillText"}
+{"level":30,"time":"2026-01-06T16:03:25.017Z","pid":1180,"hostname":"USER","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2026-01-06T16:03:25.018Z","pid":1180,"hostname":"USER","msg":"Strict mode is enabled, find Locator with xpath=//label[text()='Female'] in page."}
+{"level":30,"time":"2026-01-06T16:03:25.029Z","pid":1180,"hostname":"USER","msg":"End of node method waitForElementState"}
+{"level":30,"time":"2026-01-06T16:03:25.041Z","pid":1180,"hostname":"USER","msg":"Start of node method click"}
+{"level":30,"time":"2026-01-06T16:03:25.042Z","pid":1180,"hostname":"USER","msg":"Strict mode is enabled, find Locator with xpath=//label[text()='Female'] in page."}
+{"level":30,"time":"2026-01-06T16:03:25.530Z","pid":1180,"hostname":"USER","msg":"End of node method click"}
+{"level":30,"time":"2026-01-06T16:03:25.568Z","pid":1180,"hostname":"USER","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2026-01-06T16:03:25.569Z","pid":1180,"hostname":"USER","msg":"Strict mode is enabled, find Locator with xpath=//label[text()='Sports'] in page."}
+{"level":30,"time":"2026-01-06T16:03:25.588Z","pid":1180,"hostname":"USER","msg":"End of node method waitForElementState"}
+{"level":30,"time":"2026-01-06T16:03:25.613Z","pid":1180,"hostname":"USER","msg":"Start of node method click"}
+{"level":30,"time":"2026-01-06T16:03:25.613Z","pid":1180,"hostname":"USER","msg":"Strict mode is enabled, find Locator with xpath=//label[text()='Sports'] in page."}
+{"level":30,"time":"2026-01-06T16:03:25.923Z","pid":1180,"hostname":"USER","msg":"End of node method click"}
+{"level":30,"time":"2026-01-06T16:03:25.947Z","pid":1180,"hostname":"USER","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2026-01-06T16:03:25.947Z","pid":1180,"hostname":"USER","msg":"Strict mode is enabled, find Locator with xpath=//label[text()='Music'] in page."}
+{"level":30,"time":"2026-01-06T16:03:25.979Z","pid":1180,"hostname":"USER","msg":"End of node method waitForElementState"}
+{"level":30,"time":"2026-01-06T16:03:25.992Z","pid":1180,"hostname":"USER","msg":"Start of node method click"}
+{"level":30,"time":"2026-01-06T16:03:25.992Z","pid":1180,"hostname":"USER","msg":"Strict mode is enabled, find Locator with xpath=//label[text()='Music'] in page."}
+{"level":30,"time":"2026-01-06T16:03:26.075Z","pid":1180,"hostname":"USER","msg":"End of node method click"}
+{"level":30,"time":"2026-01-06T16:03:26.092Z","pid":1180,"hostname":"USER","msg":"Start of node method click"}
+{"level":30,"time":"2026-01-06T16:03:26.092Z","pid":1180,"hostname":"USER","msg":"Strict mode is enabled, find Locator with xpath=//div[@id='state']//*[contains(@class, 'css-1hwfws3')] in page."}
+{"level":30,"time":"2026-01-06T16:03:26.262Z","pid":1180,"hostname":"USER","msg":"End of node method click"}
+{"level":30,"time":"2026-01-06T16:03:26.278Z","pid":1180,"hostname":"USER","msg":"Start of node method click"}
+{"level":30,"time":"2026-01-06T16:03:26.278Z","pid":1180,"hostname":"USER","msg":"Strict mode is enabled, find Locator with xpath=//div[text()='NCR'] in page."}
+{"level":30,"time":"2026-01-06T16:03:26.543Z","pid":1180,"hostname":"USER","msg":"End of node method click"}
+{"level":30,"time":"2026-01-06T16:03:26.561Z","pid":1180,"hostname":"USER","msg":"Start of node method click"}
+{"level":30,"time":"2026-01-06T16:03:26.562Z","pid":1180,"hostname":"USER","msg":"Strict mode is enabled, find Locator with xpath=//div[@id='city']//*[contains(@class, 'css-1hwfws3')] in page."}
+{"level":30,"time":"2026-01-06T16:03:26.633Z","pid":1180,"hostname":"USER","msg":"End of node method click"}
+{"level":30,"time":"2026-01-06T16:03:26.650Z","pid":1180,"hostname":"USER","msg":"Start of node method click"}
+{"level":30,"time":"2026-01-06T16:03:26.650Z","pid":1180,"hostname":"USER","msg":"Strict mode is enabled, find Locator with xpath=//div[text()='Gurgaon'] in page."}
+{"level":30,"time":"2026-01-06T16:03:26.813Z","pid":1180,"hostname":"USER","msg":"End of node method click"}
+{"level":30,"time":"2026-01-06T16:03:26.829Z","pid":1180,"hostname":"USER","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2026-01-06T16:03:26.829Z","pid":1180,"hostname":"USER","msg":"Strict mode is enabled, find Locator with id=currentAddress in page."}
+{"level":30,"time":"2026-01-06T16:03:26.839Z","pid":1180,"hostname":"USER","msg":"End of node method waitForElementState"}
+{"level":30,"time":"2026-01-06T16:03:26.845Z","pid":1180,"hostname":"USER","msg":"Start of node method fillText"}
+{"level":30,"time":"2026-01-06T16:03:26.845Z","pid":1180,"hostname":"USER","msg":"Strict mode is enabled, find Locator with id=currentAddress in page."}
+{"level":30,"time":"2026-01-06T16:03:26.862Z","pid":1180,"hostname":"USER","msg":"End of node method fillText"}
+{"level":30,"time":"2026-01-06T16:03:26.879Z","pid":1180,"hostname":"USER","msg":"Start of node method click"}
+{"level":30,"time":"2026-01-06T16:03:26.879Z","pid":1180,"hostname":"USER","msg":"Strict mode is enabled, find Locator with id=dateOfBirthInput in page."}
+{"level":30,"time":"2026-01-06T16:03:27.043Z","pid":1180,"hostname":"USER","msg":"End of node method click"}
+{"level":30,"time":"2026-01-06T16:03:27.050Z","pid":1180,"hostname":"USER","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2026-01-06T16:03:27.051Z","pid":1180,"hostname":"USER","msg":"Strict mode is enabled, find Locator with id=dateOfBirthInput in page."}
+{"level":30,"time":"2026-01-06T16:03:27.059Z","pid":1180,"hostname":"USER","msg":"End of node method waitForElementState"}
+{"level":30,"time":"2026-01-06T16:03:27.066Z","pid":1180,"hostname":"USER","msg":"Start of node method clearText"}
+{"level":30,"time":"2026-01-06T16:03:27.066Z","pid":1180,"hostname":"USER","msg":"Strict mode is enabled, find Locator with id=dateOfBirthInput in page."}
+{"level":30,"time":"2026-01-06T16:03:27.123Z","pid":1180,"hostname":"USER","msg":"End of node method clearText"}
+{"level":30,"time":"2026-01-06T16:03:27.131Z","pid":1180,"hostname":"USER","msg":"Start of node method fillText"}
+{"level":30,"time":"2026-01-06T16:03:27.131Z","pid":1180,"hostname":"USER","msg":"Strict mode is enabled, find Locator with id=dateOfBirthInput in page."}
+{"level":30,"time":"2026-01-06T16:03:29.247Z","pid":1180,"hostname":"USER","msg":"Removed page=d39b1cf1-fbea-4c03-bcb0-a5d33ecdddbb from context=b39fbd89-e4a1-49e4-a065-d04d0333100a page stack"}
+================= Original suppressed error =================
+locator.fill: Target page, context or browser has been closed
+Call log:
+[2m  - waiting for locator('id=dateOfBirthInput')[22m
+
+    at fillText (D:\robot-filed-2\.venv\Lib\site-packages\Browser\wrapper\index.js:12293:17)
+    at async PlaywrightServer.fillText (D:\robot-filed-2\.venv\Lib\site-packages\Browser\wrapper\index.js:13635:28)
+=============================================================
+{"level":30,"time":"2026-01-06T16:03:29.248Z","pid":1180,"hostname":"USER","msg":"Error of node method  fillText"}
+{"level":30,"time":"2026-01-06T16:03:29.264Z","pid":1180,"hostname":"USER","msg":"Start of node method takeScreenshot"}
+================= Original suppressed error =================
+Error: Tried to take screenshot, but no page was open.
+    at exists (D:\robot-filed-2\.venv\Lib\site-packages\Browser\wrapper\index.js:11096:11)
+    at takeScreenshot (D:\robot-filed-2\.venv\Lib\site-packages\Browser\wrapper\index.js:11152:3)
+    at PlaywrightServer.takeScreenshot (D:\robot-filed-2\.venv\Lib\site-packages\Browser\wrapper\index.js:13635:34)
+    at Object.onReceiveHalfClose (D:\robot-filed-2\.venv\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (D:\robot-filed-2\.venv\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (D:\robot-filed-2\.venv\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (D:\robot-filed-2\.venv\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:529:35)
+    at endReadableNT (node:internal/streams/readable:1400:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+=============================================================
+{"level":30,"time":"2026-01-06T16:03:29.264Z","pid":1180,"hostname":"USER","msg":"Error of node method  takeScreenshot"}
+{"level":30,"time":"2026-01-06T16:03:29.496Z","pid":1180,"hostname":"USER","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-01-06T16:03:29.496Z","pid":1180,"hostname":"USER","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-01-06T16:03:32.506Z","pid":1180,"hostname":"USER","msg":"Start of node method closeBrowser"}
+{"level":30,"time":"2026-01-06T16:03:33.047Z","pid":1180,"hostname":"USER","msg":"End of node method closeBrowser"}
+================= Original suppressed error =================
+Error: Browser has been closed.
+    at PlaywrightState.getActiveBrowser (D:\robot-filed-2\.venv\Lib\site-packages\Browser\wrapper\index.js:12672:15)
+    at PlaywrightServer.getActiveBrowser (D:\robot-filed-2\.venv\Lib\site-packages\Browser\wrapper\index.js:13622:59)
+    at PlaywrightServer.setTimeout (D:\robot-filed-2\.venv\Lib\site-packages\Browser\wrapper\index.js:13873:57)
+    at Object.onReceiveHalfClose (D:\robot-filed-2\.venv\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (D:\robot-filed-2\.venv\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (D:\robot-filed-2\.venv\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (D:\robot-filed-2\.venv\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:529:35)
+    at endReadableNT (node:internal/streams/readable:1400:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+=============================================================
+{"level":30,"time":"2026-01-06T16:03:33.056Z","pid":1180,"hostname":"USER","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2026-01-06T16:03:33.056Z","pid":1180,"hostname":"USER","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2026-01-06T16:03:34.198Z","pid":1180,"hostname":"USER","msg":"Start of node method closeAllBrowsers"}
+{"level":30,"time":"2026-01-06T16:03:34.198Z","pid":1180,"hostname":"USER","msg":"End of node method closeAllBrowsers"}
